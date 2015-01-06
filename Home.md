@@ -4,6 +4,11 @@
 
 Le code camp Pimp My Data est ouvert à tous les étudiants désireux de s’initier aux technologies web front-end pour la visualisation d'information.
 
+## Pourquoi apprendre le web front-end ?
+* Les technologies web sont devenues extrêmement populaires, y compris pour les applications complexes qui sont de plus en plus accessibles par un navigateur web.
+* Internet est excellent moyen de partager ses idées. La dataviz permet d'appuyer ses arguments.
+* Le web favorise la créativité.
+
 ## De quoi avons nous besoin pour réaliser une dataviz ?
 
 D'un contenant et d'un conteneur !
