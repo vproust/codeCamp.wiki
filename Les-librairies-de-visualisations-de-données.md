@@ -1,3 +1,15 @@
+# Les librairies de visualisation multifonctions
+
+## Les librairies "prêtes à l'emploi"
+### Google Chart
+### High chart
+
+## Les librairies qui demandent plus de travail
+### D3.js
+### Raphaël
+
+
+
 ## Afficher des données géographiques
 
 ### CartoDB
