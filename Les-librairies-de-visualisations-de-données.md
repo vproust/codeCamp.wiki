@@ -1,7 +1,12 @@
 # Les librairies de visualisation multifonctions
 
 ## Les librairies "prêtes à l'emploi"
+
+Ces librairies ont l'avantage d'être très simples à utiliser et rapide à mettre en place.
 ### Google Chart
+
+
+La fonction "control" permet de proposer à l'utilisateur une interactivité avec les données. Comme tous les outils google, la documentation à l'avantage d'être claire et précise.
 ### High chart
 
 ## Les librairies qui demandent plus de travail
