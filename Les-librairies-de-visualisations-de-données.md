@@ -9,8 +9,11 @@ Ces librairies ont l'avantage d'être très simples à utiliser et rapide à met
 
 
 La fonction "control" permet de proposer à l'utilisateur une interactivité avec les données. Comme tous les outils google, la documentation à l'avantage d'être claire et précise.
-### High chart
 
+https://developers.google.com/chart/
+### High chart
+Dans le même esprit que google chart mais un peu plus évolutif.
+https://developers.google.com/chart/
 ## Les librairies qui demandent plus de travail
 ### D3.js
 ### Raphaël
