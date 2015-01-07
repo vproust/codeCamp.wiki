@@ -7,6 +7,8 @@ Datamap permet de visualiser des données au format carte du monde. Par exemple,
 
 `http://datamaps.github.io/`
 
-### http://cartodb.com/
+### CartoDB
 
 CartoDB permet de générer des visualisations géographiques très simplement et surtout très rapidement. Les fonds de cartes sont customisables avec mapbox.
+
+http://cartodb.com/
