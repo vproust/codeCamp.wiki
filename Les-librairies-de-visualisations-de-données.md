@@ -5,7 +5,7 @@ _Par Fabien Richard, membre de l'équipe vainqueur du hyblab 2014_
 
 Datamap permet de visualiser des données au format carte du monde. Par exemple, Datamap permet de mettre en valeur les pays les plus consommateurs de chewing-gum grâce à un nuancier de couleurs et d'afficher le nombre de chewing-gum consommés par habitant par an, au survol d'un pays par le curseur de la souris. Datamaps est écrit en javascript et utilise D3.js pour afficher les données sur la carte. Il est très facile d'apprendre à utiliser cet outil et il est très customisable.
 
-`http://datamaps.github.io/`
+http://datamaps.github.io
 
 ### CartoDB
 
