@@ -1,3 +1,5 @@
+Cette rubrique n'a pas pour volonté d'être une "liste des 20 meilleures librairies de dataviz" comme on peut trouver sur internet mais plutôt une liste des librairies utilisées pour le Hyblab l'année dernière.
+
 # Les librairies de visualisation multifonctions
 
 ## Les librairies "prêtes à l'emploi"
