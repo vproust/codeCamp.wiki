@@ -1,4 +1,4 @@
-## Afficher des cartes géographiques
+## Afficher des données géographiques
 
 ### Datamap
 _Par Fabien Richard, membre de l'équipe vainqueur du hyblab 2014_
